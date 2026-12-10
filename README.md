@@ -1,8 +1,6 @@
 # RTL-Functional-Verification
 FIFO Design and Functional Verification using Verilog and Icarus Verilog
 
-# RTL Functional Verification – FIFO Design
-
 ## Project Overview
 Designed and verified a synchronous First-In First-Out (FIFO) buffer using Verilog HDL. The project demonstrates RTL design, functional verification, simulation, and waveform debugging.
 
